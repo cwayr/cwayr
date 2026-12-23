@@ -18,7 +18,7 @@
 
   <!-- Header row -->
   <text x="34" y="34" class="kicker">MONTHLY PULSE</text>
-  <text x="514" y="34" text-anchor="end" class="submeta">2,654 TOTAL  ·  249 ACTIVE  ·  43D BEST</text>
+  <text x="514" y="34" text-anchor="end" class="submeta">2,655 TOTAL  ·  249 ACTIVE  ·  43D BEST</text>
   <text x="554" y="34" class="kicker">WEEKLY RHYTHM</text>
   <line x1="34" y1="46" x2="786" y2="46" stroke="#262e3d" stroke-width="1"/>
 
