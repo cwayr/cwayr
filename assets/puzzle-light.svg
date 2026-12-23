@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="244" viewBox="0 0 820 244" role="img" aria-label="The Daily Pixel No. 357 — 5x5 Nonogram">
+  <style>
+    .kicker { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #c87d32; letter-spacing: 1.4px; }
+    .issue { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9c9488; letter-spacing: 0.8px; }
+    .headline { font: 600 20px Georgia, "Times New Roman", serif; fill: #2c2a29; }
+    .body { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #6e685f; }
+    .hint { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9c9488; }
+    .clue { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #2c2a29; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="819" height="243" rx="10" fill="#f4efe6" stroke="#ddd5c7"/>
+
+  <!-- Newspaper masthead rule -->
+  <text x="32" y="34" class="kicker">THE DAILY PIXEL  ·  5×5 NONOGRAM</text>
+  <text x="788" y="34" text-anchor="end" class="issue">NO. 357  ·  DEC 23, 2026</text>
+  <line x1="32" y1="44" x2="788" y2="44" stroke="#ddd5c7" stroke-width="1"/>
+
+  <!-- Left editorial column -->
+  <text x="32" y="88" class="headline">Today&apos;s Pocket Puzzle</text>
+  <text x="32" y="114" class="body">Each number marks a contiguous run of filled pixels</text>
+  <text x="32" y="134" class="body">in that row or column. Solve the 5×5 grid to reveal</text>
+  <text x="32" y="154" class="body">today&apos;s hidden pixel sprite.</text>
+
+  <rect x="32" y="176" width="176" height="26" rx="5" fill="#ebe4d8" stroke="#e6dfd3"/>
+  <text x="44" y="193" class="hint">THEME: TRAIL</text>
+
+  <text x="32" y="224" class="hint">Rotates daily via GitHub Actions · Expand below for answer</text>
+
+  <!-- Right 5x5 Nonogram grid -->
+  <g shape-rendering="crispEdges">
+    <text x="589" y="78" text-anchor="middle" class="clue">2</text><text x="615" y="78" text-anchor="middle" class="clue">1</text><text x="615" y="64" text-anchor="middle" class="clue">2</text><text x="641" y="78" text-anchor="middle" class="clue">1</text><text x="641" y="64" text-anchor="middle" class="clue">3</text><text x="667" y="78" text-anchor="middle" class="clue">1</text><text x="667" y="64" text-anchor="middle" class="clue">2</text><text x="693" y="78" text-anchor="middle" class="clue">2</text><text x="564" y="105" text-anchor="end" class="clue">1</text><text x="564" y="131" text-anchor="end" class="clue">3</text><text x="564" y="157" text-anchor="end" class="clue">5</text><text x="564" y="183" text-anchor="end" class="clue">1 1</text><text x="564" y="209" text-anchor="end" class="clue">3</text><rect x="576" y="88" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="602" y="88" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="628" y="88" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="654" y="88" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="680" y="88" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="576" y="114" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="602" y="114" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="628" y="114" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="654" y="114" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="680" y="114" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="576" y="140" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="602" y="140" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="628" y="140" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="654" y="140" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="680" y="140" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="576" y="166" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="602" y="166" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="628" y="166" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="654" y="166" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="680" y="166" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="576" y="192" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="602" y="192" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="628" y="192" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="654" y="192" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="680" y="192" width="26" height="26" fill="#faf7f2" stroke="#cfc6b8" stroke-width="1"/><rect x="576" y="88" width="130" height="130" fill="none" stroke="#6e685f" stroke-width="1.5"/>
+  </g>
+</svg>
