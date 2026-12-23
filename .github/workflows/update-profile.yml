@@ -23,6 +23,7 @@ jobs:
       - name: Generate dark and light SVG assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: python3 scripts/generate_assets.py
 
       - name: Commit updated assets

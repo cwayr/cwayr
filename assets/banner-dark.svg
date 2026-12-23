@@ -14,10 +14,8 @@
     @keyframes steam { 0%, 100% { transform: translateY(0px); opacity: 0.55; } 50% { transform: translateY(-4px); opacity: 0.15; } }
   </style>
 
-  <!-- Card frame -->
   <rect x="0.5" y="0.5" width="819" height="199" rx="10" fill="#1a1f29" stroke="#2e3748"/>
 
-  <!-- Subtle pixel corner marks -->
   <g shape-rendering="crispEdges">
     <rect x="12" y="12" width="4" height="4" fill="#e6b450" fill-opacity="0.7"/>
     <rect x="804" y="12" width="4" height="4" fill="#e6b450" fill-opacity="0.7"/>
@@ -25,12 +23,10 @@
     <rect x="804" y="184" width="4" height="4" fill="#e6b450" fill-opacity="0.7"/>
   </g>
 
-  <!-- Left typography block -->
   <text x="42" y="54" class="handle">@cwayr</text>
   <text x="42" y="92" class="title">Caleb Waymeyer</text>
   <text x="42" y="120" class="sub">Full-stack engineer into AI, automation, and data scraping.</text>
 
-  <!-- Subtle pixel divider -->
   <g shape-rendering="crispEdges">
     <rect x="42" y="138" width="24" height="2" fill="#e6b450"/>
     <rect x="70" y="138" width="8" height="2" fill="#87c38f"/>
@@ -39,7 +35,6 @@
 
   <text x="42" y="164" class="meta">FULL STACK  ·  AI  ·  AUTOMATION  ·  SCRAPING</text>
 
-  <!-- Right lo-fi pixel workspace scene -->
   <g shape-rendering="crispEdges">
     <rect x="520" y="28" width="148" height="92" fill="#333d4f"/>
     <rect x="524" y="32" width="140" height="84" fill="#121722"/>
