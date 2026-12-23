@@ -516,7 +516,7 @@ def build_banner_svg(mode: str) -> str:
   <!-- Left typography block -->
   <text x="42" y="54" class="handle">@cwayr</text>
   <text x="42" y="92" class="title">Caleb Waymeyer</text>
-  <text x="42" y="120" class="sub">Software engineer building cloud tools, web apps, and indie games.</text>
+  <text x="42" y="120" class="sub">Full-stack engineer into AI, automation, and data scraping.</text>
 
   <!-- Subtle pixel divider -->
   <g shape-rendering="crispEdges">
@@ -525,7 +525,7 @@ def build_banner_svg(mode: str) -> str:
     <rect x="82" y="138" width="4" height="2" fill="{t["coral"]}"/>
   </g>
 
-  <text x="42" y="164" class="meta">CLOUD  ·  WEB  ·  GAME DEV  ·  TERMINAL CRAFT</text>
+  <text x="42" y="164" class="meta">FULL STACK  ·  AI  ·  AUTOMATION  ·  SCRAPING</text>
 
   <!-- Right lo-fi pixel workspace scene -->
   <g shape-rendering="crispEdges">
