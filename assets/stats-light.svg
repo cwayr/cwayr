@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="98" viewBox="0 0 820 98" role="img" aria-label="GitHub Stats for cwayr">
+  <style>
+    .mval { font: 600 22px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #2c2a29; }
+    .mlabel { font: 500 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9c9488; letter-spacing: 0.8px; }
+    .sec { font: 500 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9c9488; letter-spacing: 0.9px; }
+    .leg { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #6e685f; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="819" height="97" rx="10" fill="#f4efe6" stroke="#ddd5c7"/>
+
+  <!-- Left: GitHub metrics -->
+  <text x="28" y="44" class="mval">17</text><text x="28" y="64" class="mlabel">REPOS</text><line x1="138" y1="28" x2="138" y2="70" stroke="#e6dfd3" stroke-width="1"/><text x="156" y="44" class="mval">4</text><text x="156" y="64" class="mlabel">STARS</text><line x1="266" y1="28" x2="266" y2="70" stroke="#e6dfd3" stroke-width="1"/><text x="284" y="44" class="mval">10</text><text x="284" y="64" class="mlabel">FOLLOWERS</text>
+
+  <!-- Divider between metrics and languages -->
+  <line x1="424" y1="20" x2="424" y2="78" stroke="#ddd5c7" stroke-width="1"/>
+
+  <!-- Right: Top languages pixel bar -->
+  <text x="446" y="24" class="sec">TOP LANGUAGES</text>
+  <g shape-rendering="crispEdges">
+    <rect x="446" y="34" width="173" height="10" fill="#e6b450"/><rect x="621" y="34" width="85" height="10" fill="#87c38f"/><rect x="708" y="34" width="26" height="10" fill="#73b8ff"/><rect x="736" y="34" width="26" height="10" fill="#e07a5f"/><rect x="764" y="34" width="28" height="10" fill="#b89cf0"/>
+    <rect x="446" y="54" width="7" height="7" fill="#e6b450"/><text x="458" y="62" class="leg">JavaScript <tspan fill="#9c9488">50%</tspan></text><rect x="566" y="54" width="7" height="7" fill="#87c38f"/><text x="578" y="62" class="leg">Python <tspan fill="#9c9488">25%</tspan></text><rect x="686" y="54" width="7" height="7" fill="#73b8ff"/><text x="698" y="62" class="leg">CSS <tspan fill="#9c9488">8%</tspan></text><rect x="446" y="72" width="7" height="7" fill="#e07a5f"/><text x="458" y="80" class="leg">Lua <tspan fill="#9c9488">8%</tspan></text><rect x="566" y="72" width="7" height="7" fill="#b89cf0"/><text x="578" y="80" class="leg">Rust <tspan fill="#9c9488">8%</tspan></text>
+  </g>
+</svg>

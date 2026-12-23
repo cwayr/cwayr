@@ -1,47 +1,63 @@
-<!--
 <div align="center">
-  
-<img src="https://github.com/cwayr/react-deployment-template/assets/60524606/807fea35-2a69-46a6-b75f-678db20333ab" width=320/>
-<div></div><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Caleb Waymeyer — @cwayr" src="./assets/banner-dark.svg" width="820" />
+  </picture>
 
-</div>
--->
-
-<!-- GITHUB STATS -->
-<div align="center">
-  <img height="90" src="https://github-readme-stats.vercel.app/api?username=cwayr&theme=ayu-mirage&hide_border=true&show_icons=true&rank_icon=github&hide=contribs" />
-  <img height="90" src="https://github-readme-stats.vercel.app/api/top-langs?username=cwayr&theme=ayu-mirage&layout=compact&hide_border=true&langs_count=8&card_width=320" />
-</div>
-
-<!--
-<div align="center">
-![LeetCode Stats](https://leetcode.card.workers.dev/cwayr?theme=react&hide_border=true&font=baloo&extension=null&theme=nord&width=320)
-</div>
--->
-
-<!-- CONTACT -->
-<!--
-<div align="center"> 
-<h6><i>Contact me</i></h6>
-<div float="left">
-  <a href="https://www.linkedin.com/in/calebwaymeyer/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://x.com/calebwaymeyer" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <!-- <a href="mailto:calebwaymeyer@protonmail.com"><img src="https://img.shields.io/badge/proton%20mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a> -->
-<!--
-</div>
-</div>
--->
-
-<!--';
- <div align="center"> 
-<h6><i>Choose a coding playlist</i></h6> 
-<a href="https://open.spotify.com/playlist/6GPNTJxqjsCHXtzBvkb0Pl" target="_blank"><img src="https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white" /></a>
-<a href="https://open.spotify.com/playlist/3Q3Yw2YgZSLBLUJCZV4rBp" target="_blank"><img src="https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white" /></a>
+  <p>
+    <a href="https://www.linkedin.com/in/calebwaymeyer/">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://x.com/c_wayr">X (@c_wayr)</a>
+    &nbsp;·&nbsp;
+    <a href="https://githubtune.com/cwayr">Hear my GitHub</a>
+    &nbsp;·&nbsp;
+    Coding Playlists:
+    <a href="https://open.spotify.com/playlist/6GPNTJxqjsCHXtzBvkb0Pl">I</a> /
+    <a href="https://open.spotify.com/playlist/3Q3Yw2YgZSLBLUJCZV4rBp">II</a>
+  </p>
 </div>
 
 <br />
 
+### Setup & Gear
+
+- **Terminal & CLI** — Ghostty, Neovim, Zellij, Starship, `rex` ([`dot-files`](https://github.com/cwayr/dot-files))
+- **Font** — [Berkeley Mono](https://berkeleygraphics.com/typefaces/berkeley-mono/)
+- **Keyboard** — Kinesis Advantage360 Pro ([`Adv360-Pro-ZMK`](https://github.com/cwayr/Adv360-Pro-ZMK))
+
+<br />
+
+### Snapshot
+
 <div align="center">
-<a href="https://githubtune.com" target="_blank"><b>githubtune.com</b></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub activity snapshot for cwayr" src="./assets/stats-dark.svg" width="820" />
+  </picture>
 </div>
--->
+
+<br />
+
+### The Daily Pixel
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/puzzle-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/puzzle-light.svg" />
+    <img alt="The Daily Pixel — 5x5 Nonogram" src="./assets/puzzle-dark.svg" width="820" />
+  </picture>
+</div>
+
+<details>
+  <summary>Reveal today's solution</summary>
+  <br />
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/puzzle-solution-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/puzzle-solution-light.svg" />
+      <img alt="Today's Daily Pixel solution" src="./assets/puzzle-solution-dark.svg" width="360" />
+    </picture>
+  </div>
+</details>
