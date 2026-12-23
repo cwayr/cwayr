@@ -1,4 +1,4 @@
-name: Update Daily Pixel & Stats
+name: Update Profile Stats
 
 on:
   schedule:
@@ -34,6 +34,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No asset changes to commit."
           else
-            git commit -m "chore: update daily pixel puzzle and stats"
+            git commit -m "chore: update profile activity and language stats"
             git push
           fi
