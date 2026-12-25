@@ -25,7 +25,7 @@
 
   <text x="42" y="54" class="handle">@cwayr</text>
   <text x="42" y="92" class="title">Caleb Waymeyer</text>
-  <text x="42" y="120" class="sub">Full-stack engineer interested in data, automation, and AI.</text>
+  <text x="42" y="120" class="sub">Full-stack engineer into AI, automation, and data scraping.</text>
 
   <g shape-rendering="crispEdges">
     <rect x="42" y="138" width="24" height="2" fill="#c87d32"/>
