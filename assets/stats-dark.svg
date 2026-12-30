@@ -18,7 +18,7 @@
 
   <!-- Header row -->
   <text x="34" y="34" class="kicker">MONTHLY PULSE</text>
-  <text x="514" y="34" text-anchor="end" class="submeta">2,731 TOTAL  ·  253 ACTIVE  ·  43D BEST</text>
+  <text x="514" y="34" text-anchor="end" class="submeta">2,737 TOTAL  ·  255 ACTIVE  ·  43D BEST</text>
   <text x="554" y="34" class="kicker">WEEKLY RHYTHM</text>
   <line x1="34" y1="46" x2="786" y2="46" stroke="#262e3d" stroke-width="1"/>
 
@@ -36,7 +36,7 @@
   </g>
   <line x1="34" y1="184" x2="786" y2="184" stroke="#262e3d" stroke-width="1"/>
   <g shape-rendering="crispEdges">
-    <rect x="34" y="198" width="359" height="8" fill="#6cb6ff"/><rect x="395" y="198" width="178" height="8" fill="#76d7c4"/><rect x="575" y="198" width="156" height="8" fill="#e6b450"/><rect x="733" y="198" width="28" height="8" fill="#e07a5f"/><rect x="763" y="198" width="23" height="8" fill="#b89cf0"/>
-    <rect x="34" y="220" width="7" height="7" fill="#6cb6ff"/><text x="46" y="228" class="leg">TypeScript <tspan fill="#5c6773">48%</tspan></text><rect x="184" y="220" width="7" height="7" fill="#76d7c4"/><text x="196" y="228" class="leg">Go <tspan fill="#5c6773">24%</tspan></text><rect x="334" y="220" width="7" height="7" fill="#e6b450"/><text x="346" y="228" class="leg">Python <tspan fill="#5c6773">21%</tspan></text><rect x="484" y="220" width="7" height="7" fill="#e07a5f"/><text x="496" y="228" class="leg">PLpgSQL <tspan fill="#5c6773">4%</tspan></text><rect x="634" y="220" width="7" height="7" fill="#b89cf0"/><text x="646" y="228" class="leg">GDScript <tspan fill="#5c6773">3%</tspan></text>
+    <rect x="34" y="198" width="359" height="8" fill="#6cb6ff"/><rect x="395" y="198" width="182" height="8" fill="#76d7c4"/><rect x="579" y="198" width="159" height="8" fill="#e6b450"/><rect x="740" y="198" width="21" height="8" fill="#e07a5f"/><rect x="763" y="198" width="23" height="8" fill="#b89cf0"/>
+    <rect x="34" y="220" width="7" height="7" fill="#6cb6ff"/><text x="46" y="228" class="leg">TypeScript <tspan fill="#5c6773">47%</tspan></text><rect x="184" y="220" width="7" height="7" fill="#76d7c4"/><text x="196" y="228" class="leg">Go <tspan fill="#5c6773">24%</tspan></text><rect x="334" y="220" width="7" height="7" fill="#e6b450"/><text x="346" y="228" class="leg">Python <tspan fill="#5c6773">21%</tspan></text><rect x="484" y="220" width="7" height="7" fill="#e07a5f"/><text x="496" y="228" class="leg">PLpgSQL <tspan fill="#5c6773">3%</tspan></text><rect x="634" y="220" width="7" height="7" fill="#b89cf0"/><text x="646" y="228" class="leg">GDScript <tspan fill="#5c6773">3%</tspan></text>
   </g>
 </svg>
